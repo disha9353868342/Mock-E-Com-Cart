@@ -1,0 +1,5 @@
+Mock E-Com Cart is a simple full-stack e-commerce shopping cart application developed as part of the Vibe Commerce internship task. It uses React.js for the frontend, Node.js and Express.js for the backend, and mock data instead of a real database. The application follows a REST API structure and includes features such as displaying a list of products, adding or removing items from the cart, calculating the total price, and a checkout process where users can enter their name and email to generate a mock receipt showing the total amount and timestamp. It also has a responsive design suitable for different screen sizes.
+
+To set up the backend, open the terminal, navigate to the backend folder using cd backend, install the dependencies using npm install, and start the server with npx nodemon server.js
+
+To set up and run the frontend, open the terminal and navigate to the frontend folder using cd frontend. Then install the required dependencies with npm install, and finally start the React application by running npm start.
